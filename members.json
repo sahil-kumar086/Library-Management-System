@@ -1,0 +1,74 @@
+{
+    "s001": {
+        "Name": "Sahil",
+        "Type": "Student",
+        "Borrowed_books": [],
+        "Fines": [
+            20
+        ]
+    },
+    "s002": {
+        "Name": "Ravi",
+        "Type": "Student",
+        "Borrowed_books": [],
+        "Fines": [
+            20
+        ]
+    },
+    "s003": {
+        "Name": "Arjun",
+        "Type": "Student",
+        "Borrowed_books": [],
+        "Fines": [
+            20
+        ]
+    },
+    "t001": {
+        "Name": "Anita",
+        "Type": "Teacher",
+        "Borrowed_books": [],
+        "Fines": [
+            20
+        ]
+    },
+    "t002": {
+        "Name": "Meera",
+        "Type": "Teacher",
+        "Borrowed_books": [],
+        "Fines": [
+            20
+        ]
+    },
+    "t003": {
+        "Name": "Subhash",
+        "Type": "Teacher",
+        "Borrowed_books": [],
+        "Fines": [
+            20
+        ]
+    },
+    "s004": {
+        "Name": "Aman",
+        "Type": "Student",
+        "Borrowed_books": [],
+        "Fines": [
+            20
+        ]
+    },
+    "s005": {
+        "Name": "Surya Singh Chauhan",
+        "Type": "Student",
+        "Borrowed_books": [],
+        "Fines": [
+            20
+        ]
+    },
+    "t004": {
+        "Name": "Mohit Sharma",
+        "Type": "Teacher",
+        "Borrowed_books": [],
+        "Fines": [
+            20
+        ]
+    }
+}
